@@ -10,6 +10,7 @@ body{
 /* Header */
 .navbar{
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
@@ -357,6 +358,7 @@ body{
 @media (max-width: 768px) {
   .navbar {
     display: flex;
+    flex-direction:row;
     align-items: center;
     justify-content: space-between;
     flex-wrap: nowrap;
